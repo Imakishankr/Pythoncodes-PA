@@ -1,0 +1,5 @@
+set device-group demo address web fqdn web.example.com
+set device-group demo address api fqdn api.example.org
+set device-group demo address-group sites static web
+set device-group demo address-group sites static api
+set device-group demo address-group frontend static web

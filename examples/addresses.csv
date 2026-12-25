@@ -1,0 +1,4 @@
+Name,FQDN,Group
+web,web.example.com,sites
+api,api.example.org,sites
+web,web.example.com,frontend
